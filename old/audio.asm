@@ -1,0 +1,10 @@
+.SEGMENT "AUDIO"
+.INCLUDE "constants.asm"
+.INCLUDE "macros.asm"
+.INCLUDE "ram.asm"
+.INCLUDE "registers.asm"
+.INCLUDE "track.asm"
+.INCLUDE "header.asm"
+.INCLUDE "engine.asm"
+.INCLUDE "track_pointers.asm"
+.INCLUDE ;insert file name
